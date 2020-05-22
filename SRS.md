@@ -1,4 +1,4 @@
-**Scope **
+****Scope ****
 A photo share App that allows people to share photos amount of friends and family. Online-based application software utilizing modern technology and platforms to help people to share their photos using fingerprint authentication when logging into the app. We decided to create a software system that can allow that by using an android cell phone and then creating an account for someone’s pictures. the scope of the first sprint is creating a home screen, have access to the camera and uploading pictures to a server and while the scope of sprint 2 are adding logging, creating an account and use fingerprint
 The Application can handle, and direct service demanded. The Application will allow the user to share his family or friends’ pictures. The same application should be able to let the user create an account and send people invites to the site. 
 
