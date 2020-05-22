@@ -1,8 +1,8 @@
-Scope 
+**Scope **
 A photo share App that allows people to share photos amount of friends and family. Online-based application software utilizing modern technology and platforms to help people to share their photos using fingerprint authentication when logging into the app. We decided to create a software system that can allow that by using an android cell phone and then creating an account for someone’s pictures. the scope of the first sprint is creating a home screen, have access to the camera and uploading pictures to a server and while the scope of sprint 2 are adding logging, creating an account and use fingerprint
 The Application can handle, and direct service demanded. The Application will allow the user to share his family or friends’ pictures. The same application should be able to let the user create an account and send people invites to the site. 
 
-Assumptions
+**Assumptions**
 •	The application will be developed by using a language such 
 •	The team will provide necessary business experts as needed during the development 
 •	This will be a web-based application
@@ -13,12 +13,12 @@ Assumptions
 
 
 
-User Stories
+**User Stories**
 As we can see in the User Case Scenario. We have two actors. The first one is the user, the second one is the App. The App is the system that will help each user to have the ability to share any pictures they want. 
 A user is a person who is registered in the system, and the person who can manage the login, sharing, and inviting process of the App.
 The App has the ability to show those pictures to the people that the user invites to be able to see the site.
 
-Use Case Scenario
+**Use Case Scenario**
 
 1.	A user who wants to use family photos App needs to register to the App thereby creating an account.
 2.	A user who wants to share pictures need to sign in using fingerprint 
@@ -26,7 +26,7 @@ Use Case Scenario
 4.	A user is able to invite friends to check on the pictures posted
 
 
-Activity Flow
+**Activity Flow**
 1.	Launch App
 2.	Authenticate login via fingerprint
 3.	Establish Connection
@@ -37,7 +37,7 @@ Activity Flow
     6.1. Sends Friend invite to view photos
 
 
-List of Steps
+**List of Steps**
 7.	Launch App
 7.2.	Use Fingerprint Authentication
 8.	Log into Application by establishing a secure network connection
@@ -52,14 +52,14 @@ List of Steps
 10.	Invite friends to View Photos
 10.2.	Sends invite to friends by mobile phone number or email
 
-Requirements
+**Requirements**
 Requirements to run the app are as follows:
 •	Fingerprint sensor
 •	Photo Album
 •	Camera
 •	Internet Connection
 
-Test Plan
+ **Test Plan**
 ID	Step	ID	Test
 1	Launch App	1	Finger Print Authentication Tool
 2	Fingerprint Authentication	2	
