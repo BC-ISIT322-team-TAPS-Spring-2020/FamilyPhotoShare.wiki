@@ -66,12 +66,4 @@ Requirements to run the app are as follows:
 
 
 ### **TEST PLAN**
-ID	Step	ID	Test
-1	Launch App	1	Finger Print Authentication Tool
-2	Fingerprint Authentication	2	
-3	Establishes Connection	3	Successful Connection
-4	Interface Layout	4	
-5	Asks permission to access camera	5	Successfully grants permission to camera
-6	Asks permission to access photo album	6	Successfully grants permission to photo album
-7	Post Photo	7	Successfully posts photos
-8	Send friends invite to view photos	8	Successfully invite friends to view photos
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/useCaseScenario.PNG)
