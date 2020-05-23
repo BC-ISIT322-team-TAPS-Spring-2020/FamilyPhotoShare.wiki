@@ -39,6 +39,9 @@ The App has the ability to show those pictures to the people that the user invit
     6.1. Sends Friend invite to view photos
 
 
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/new.PNG)
+
+
 **List of Steps**
 7.	Launch App
     7.2.	Use Fingerprint Authentication
