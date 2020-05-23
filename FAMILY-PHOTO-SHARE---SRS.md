@@ -54,10 +54,10 @@ The App has the ability to show those pictures to the people that the user invit
 
 **Requirements**
 Requirements to run the app are as follows:
-•	Fingerprint sensor
-•	Photo Album
-•	Camera
-•	Internet Connection
+1. Fingerprint sensor
+2. Photo Album
+3. Camera
+4. Internet Connection
 
  **Test Plan**
 ID	Step	ID	Test
