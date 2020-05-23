@@ -64,7 +64,7 @@ Requirements to run the app are as follows:
 3. Camera
 4. Internet Connection
 
-**###  **TEST PLAN****
+**### TEST PLAN**
 ID	Step	ID	Test
 1	Launch App	1	Finger Print Authentication Tool
 2	Fingerprint Authentication	2	
