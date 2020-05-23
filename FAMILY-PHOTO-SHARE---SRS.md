@@ -3,12 +3,12 @@ A photo share App that allows people to share photos amount of friends and famil
 The Application can handle, and direct service demanded. The Application will allow the user to share his family or friends’ pictures. The same application should be able to let the user create an account and send people invites to the site. 
 
 **Assumptions**
-•	The application will be developed by using a language such 
-•	The team will provide necessary business experts as needed during the development 
-•	This will be a web-based application
-•	The application will have a home screen
-•	The application will provide access to the camera and photo album
-•	The Application will upload pictures to a server
+1. The application will be developed by using a language such 
+2. The team will provide necessary business experts as needed during the development 
+3. This will be a web-based application
+4. The application will have a home screen
+5. The application will provide access to the camera and photo album
+6. The Application will upload pictures to a server
 
 
 
