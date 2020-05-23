@@ -39,18 +39,18 @@ The App has the ability to show those pictures to the people that the user invit
 
 **List of Steps**
 7.	Launch App
-7.2.	Use Fingerprint Authentication
+    7.2.	Use Fingerprint Authentication
 8.	Log into Application by establishing a secure network connection
-8.2.	Profile Landing Page
-8.3.	Interface
-8.3.1.	Profile Landing Page
-8.3.2.	Post Photo Option
-8.3.3.	Invite Friend to View Photos
+    8.2.	Profile Landing Page
+    8.3.	Interface
+    8.3.1.	Profile Landing Page
+    8.3.2.	Post Photo Option
+    8.3.3.	Invite Friend to View Photos
 9.	Post Photos
-9.2.	Asks for permission to access Camera
-9.3.	Asks for permission to access Photo Album
+    9.2.	Asks for permission to access Camera
+    9.3.	Asks for permission to access Photo Album
 10.	Invite friends to View Photos
-10.2.	Sends invite to friends by mobile phone number or email
+    10.2.	Sends invite to friends by mobile phone number or email
 
 **Requirements**
 Requirements to run the app are as follows:
