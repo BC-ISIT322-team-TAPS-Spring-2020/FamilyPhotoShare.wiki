@@ -38,10 +38,16 @@ e)	****Change Management:****
 
 ### ****Team Members / Skills Inventory****
 
-**## Sean** – I bring excellent communication and decision-making skills to the group. I have a strong background in the C# language and a novice experience level of web development.
-**## Philippine** – I am good at making decision communication skills. I have an entry-level of coding experience, and good with researching.
-**## Andrew** – I bring 10 years of software testing skills to the group. I excel at technical writing & interpersonal relations and have intermediate knowledge of Object-Oriented Programming.
-**## Tiffany** – I have very strong communication skills and written skills.  My coding skills are what I would consider entry-level (since I only have school experience with coding).   I also am good at researching too.
+# **Sean**
+ – I bring excellent communication and decision-making skills to the group. I have a strong background in the C# language and a novice experience level of web development.
+
+# **Philippine** 
+– I am good at making decision communication skills. I have an entry-level of coding experience, and good with researching.
+
+# **Andrew** – I bring 10 years of software testing skills to the group. I excel at technical writing & interpersonal relations and have intermediate knowledge of Object-Oriented Programming.
+
+# **Tiffany**
+ – I have very strong communication skills and written skills.  My coding skills are what I would consider entry-level (since I only have school experience with coding).   I also am good at researching too.
 
 **### Team Meetings - Expectations and Responsibilities**
 
