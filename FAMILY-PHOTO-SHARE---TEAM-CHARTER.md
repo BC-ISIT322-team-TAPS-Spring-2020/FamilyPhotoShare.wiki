@@ -36,7 +36,7 @@ e)	****Change Management:****
 
  Change management will be documented and tracked through Github with commits and pull requests. 
 
-**### Team Members / Skills Inventory**
+### ****Team Members / Skills Inventory****
 
 **## Sean** – I bring excellent communication and decision-making skills to the group. I have a strong background in the C# language and a novice experience level of web development.
 **## Philippine** – I am good at making decision communication skills. I have an entry-level of coding experience, and good with researching.
