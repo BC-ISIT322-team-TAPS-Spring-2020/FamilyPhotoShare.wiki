@@ -55,18 +55,22 @@ e)	****Change Management:****
 We will plan on a weekly meeting to assign/discuss tasks and daily standups. The team leader will create the agenda and start with suggestions for task assignments. The meetings will end with an open discussion. Lastly, we have a designated time for “face to face” meetings via Zoom which will be recorded.
 Team members will be expected to check-in via Discord with status reports daily. These check-ins will consist of simple progress on assigned tasks. Specifically, the level to which tasks are progressing and any problems causing encountered, especially any blocking issues.
 
-### **** Equal Commitment****
+### ****Equal Commitment****
 
 Being granted the trust of my teammates, I will strive to be the best leader I can. I plan to practice an excellent task organization with clear and transparent communications. My goal is to provide a concise vision of what a successful project will look like.
+
 _**Sean**_
 
 I promise to do my best to accomplish all the tasks that I will be assign. My goal is to help my team to have clear communication with each other, and to be able to accomplish what we plan to do for this project.
+
 _**Philippine**_
 
 I promise to do my best to accomplish all the tasks that I will be assign. My goal is to help my team to have clear communication with each other, and to be able to accomplish what we plan to do for this project.
+
 _**Andrew**_
 
 I strive to work well with my team as well as communicate within my team.  I am committed to learn as much as I can with android development and to contribute to the vision of creating a successful application for our project.
+
 _**Tiffany**_
 
  ### ****Conflict Management Plan****
