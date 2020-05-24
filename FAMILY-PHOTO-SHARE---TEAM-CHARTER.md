@@ -24,6 +24,7 @@ b)     ****Task Assignments:****
 Tasks will be discussed and assigned as a group on Tuesdays. We will also do daily stand-ups to make sure everyone is on the same page.
 
 c)	****Communication Platforms:****
+
 Our primary mode of communication will be via our team Discord channel as well as email. We will be using a new Github site for version control and a repository.
 
 d)	****Documentation:****
