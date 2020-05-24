@@ -15,23 +15,23 @@ The Application can handle, and direct service demanded. The Application will al
 
 ### ****Team Management Plan****
 
-a)	Team Leadership: 
+a)	****Team Leadership: ****
 
 Sean Bruce is the team leader for the entirety of the project.
 
-b)     Task Assignments: 
+b)     ****Task Assignments: ****
 
 Tasks will be discussed and assigned as a group on Tuesdays. We will also do daily stand-ups to make sure everyone is on the same page.
 
-c)	Communication Platforms: 
+c)	****Communication Platforms: ****
 Our primary mode of communication will be via our team Discord channel as well as email. We will be using a new Github site for version control and a repository.
 
-d)	Documentation: 
+d)	****Documentation: ****
 
 Documentation will be primarily done by Philippine and Tiffany. Code versioning will be Andrew’s responsibility. Storing and sharing documentation will be lumped into communications which are Sean’s responsibility. Note-taking will be either kept in Discord chat logs, email, or recorded in Zoom meetings where applicable. 
 Tasks will have a weekly soft due date of Friday. This will time for revision where applicable and submission compilation before final turn in. 
 
-e)	Change Management:
+e)	****Change Management:****
 
  Change management will be documented and tracked through Github with commits and pull requests. 
 
