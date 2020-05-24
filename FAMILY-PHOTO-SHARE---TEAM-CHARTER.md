@@ -6,7 +6,7 @@ _**Team Charter**_
 ![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/teamcharter.PNG)
 
 
-**Project Statement, Scope, and Scale**
+****Project Statement, Scope, and Scale****
 
 
 A photo share App that allows people to share photos amount of friends and family. Online-based application software utilizing modern technology and platforms to help people to share their photos using secure authentication when logging into the app. To achieve this, we decided to utilize the Android OS and create a server to store user’s data and pictures. the scope of the first sprint includes creating a home screen, establishing camera access, and uploading pictures to a server. Time allowing, the scope of sprint 2 will include secure login, account creation, and fingerprint scanner authentication.
