@@ -7,6 +7,8 @@ _**Team Charter**_
 
 
 **### Project Statement, Scope and Scale**
+
+
 A photo share App that allows people to share photos amount of friends and family. Online-based application software utilizing modern technology and platforms to help people to share their photos using secure authentication when logging into the app. To achieve this, we decided to utilize the Android OS and create a server to store user’s data and pictures. the scope of the first sprint includes creating a home screen, establishing camera access, and uploading pictures to a server. Time allowing, the scope of sprint 2 will include secure login, account creation, and fingerprint scanner authentication.
 The Application can handle, and direct service demanded. The Application will allow the user to share his family or friends’ pictures. The same application should be able to let the user create an account and send people invites to the site.
 **### Team Management Plan**
