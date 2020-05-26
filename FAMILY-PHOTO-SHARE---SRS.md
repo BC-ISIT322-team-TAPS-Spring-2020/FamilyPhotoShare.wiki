@@ -1,5 +1,5 @@
 
-![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/PHOTOSRS.PNG)
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/PHOTOSRS.PNG)
 
 
 
@@ -44,7 +44,7 @@ The App has the ability to show those pictures to the people that the user invit
     6.1. Sends Friend invite to view photos
 
 
-![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/new.PNG)
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/new.PNG)
 
 
 ### **LIST OF STEPS**
@@ -71,4 +71,4 @@ Requirements to run the app are as follows:
 
 
 ### **TEST PLAN**
-![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/testCase.PNG)
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/testCase.PNG)
