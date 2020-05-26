@@ -3,7 +3,7 @@ _**Team Project -1, Rev 1-1 – Team Charter**_
 _**ISIT 322 Spring 2020**_
 _**Team Charter**_
 
-![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/teamcharter.PNG)
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/teamcharter.PNG)
 
 
 ### ****Project Statement, Scope, and Scale****
