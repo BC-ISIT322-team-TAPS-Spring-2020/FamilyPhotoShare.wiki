@@ -31,7 +31,7 @@ The App has the ability to show those pictures to the people that the user invit
 4.	A user is able to invite friends to check on the pictures posted
 
 
-![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/useCaseScenario.PNG)
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/useCaseScenario.PNG)
 
 ### **ACTIVITY FLOW**
 1.	Launch App
