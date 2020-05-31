@@ -76,7 +76,7 @@ Requirements to run the app are as follows:
 ### **DIAGRAMS**
 
 ERD
-https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/ERDFamilyPhotShare.PNG
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/ERDFamilyPhotShare.PNG)
 
 CLASS DIAGRAM
-https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/ClassDiagram.PNG
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/ClassDiagram.PNG)
