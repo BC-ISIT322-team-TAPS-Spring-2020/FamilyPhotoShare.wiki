@@ -80,3 +80,6 @@ ERD
 
 CLASS DIAGRAM
 ![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/ClassDiagram.PNG)
+
+SYSTEM TECHNICAL REQUIREMENT
+![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/system.PNG)
