@@ -72,3 +72,5 @@ Requirements to run the app are as follows:
 
 ### **TEST PLAN**
 ![](https://github.com/BC-ISIT322-team-TAPS-Spring-2020/FamilyPhotoShare/blob/master/documents/images/testCase.PNG)
+
+### **DIAGRAMS**
